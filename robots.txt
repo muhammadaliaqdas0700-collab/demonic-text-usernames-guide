@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://demonic-text-usernames-guide.vercel.app/sitemap.xml
